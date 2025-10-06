@@ -1,0 +1,15 @@
+{
+    "name": "mr/projetdefindestage",
+    "autoload": {
+        "psr-4": {
+            "Mr\\Projetdefindestage\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "landry005-sketch",
+            "email": "claudehioba@gmail.com"
+        }
+    ],
+    "require": {}
+}
